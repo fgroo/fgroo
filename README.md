@@ -1,18 +1,25 @@
 <div align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXRnenl1M3dpc2NlazZzbTg4cHg3M2p6dXcxNWFpNmdrdDRnbGQzMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/UVT5OLCtqbNzzxg3Dm/giphy.gif" width="100%" />
   
-  <h1 align="center">Hi there✌️ <a href="https://roadmap-rosy-one.vercel.app/" target="_blank"></a>! 👾</h1>
+  <br>
+  
+  <h1 align="center">
+    👨‍💻 fgroo @ 42 Berlin
+  </h1>
 
+  <h3 align="center">
+    <i>Software Engineering Student specializing in C & Low-Level Architecture</i>
+  </h3>
+  
   <p align="center">
-    <strong>Software Engineering Student @ 42 Berlin</strong><br>
-    <i>"It's just the beginning!"</i>
+    "It's just the beginning! 🚀"
   </p>
 
-  <p align="center">
-    <a href="https://roadmap-rosy-one.vercel.app/">
-      <img src="https://img.shields.io/badge/Check_My_Interactive-Roadmap-ff0055?style=for-the-badge&logo=vercel&logoColor=white" alt="Roadmap" />
-    </a>
-  </p>
+  <a href="https://roadmap-rosy-one.vercel.app/">
+    <img src="https://img.shields.io/badge/MY_INTERACTIVE_ROADMAP-Click_Here-000000?style=for-the-badge&logo=vercel&logoColor=white&color=black&labelColor=232323" alt="Roadmap" />
+  </a>
+  
+  <br><br>
 </div>
 
 ---
@@ -21,9 +28,10 @@
 
 I specialize in **C** and **Low-Level Architecture**. While modern stacks add layers of abstraction, I dig deep to understand how memory, processes, and kernels actually communicate.
 
-- 🔭 I’m currently working on: **High-performance C algorithms & Vibe Coding Projects with SOTA models and latest Tools**
-- 🌱 I’m currently learning: **C++, Networking & Generative AI Architecture**
-- ⚡ Fun fact: I wrote a `get_next_line` function with O(n) complexity because waiting for buffers is unnecessarily complicated (a traumatizing project).
+- 🔭 I’m currently working on: **High-performance C algorithms** & experimenting with **AI Agents** using SOTA models.
+- 🌱 I’m currently learning: **C++, Networking & Generative AI Architecture**.
+- ⚡ **Current Obsession:** I wrote a `get_next_line` function with **O(n)** complexity because standard implementations felt too overengineered.
+  <br>_(Truth be told: A past Code Golfing challenge left me slightly traumatized. But while revisiting the code to help a peer, I kept having "wait a minute" moments — which led me to rewrite the whole thing into one of the most compact and efficient implementations to date.)_
 
 ### 🛠️ Tech Stack
 
