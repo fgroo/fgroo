@@ -29,7 +29,7 @@
 I specialize in **C** and **Low-Level Architecture**. While modern stacks add layers of abstraction, I dig deep to understand how memory, processes, and kernels actually communicate.
 
 - 🔭 I’m currently working on: **High-performance C algorithms** & experimenting with **AI Agents** using SOTA models.
-- 🌱 I’m currently learning: **C++, Networking & Generative AI Architecture**.
+- 🌱 I’m currently learning: **C++, Networking & [Generative AI Architecture](https://github.com/fgroo/42-Berlin-Engine)**
 - ⚡ **Current Obsession:** I wrote a `get_next_line` function with **O(n)** complexity because standard implementations felt too overengineered.
   <br>_(Truth be told: A past Code Golfing challenge left me slightly traumatized. But while revisiting the code to help a peer, I kept having "wait a minute" moments — which led me to rewrite the whole thing into one of the most compact and efficient implementations to date.)_
 
@@ -45,8 +45,7 @@ I specialize in **C** and **Low-Level Architecture**. While modern stacks add la
 
 <div align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=fgroo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fgroo&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
+    <img src="https://readme-stats-two-peach.vercel.app/api/top-langs/?username=fgroo&theme=tokyonight&hide_border=true&bg_color=00000000" />
   </a>
 </div>
 
