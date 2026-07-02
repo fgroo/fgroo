@@ -8,7 +8,7 @@
   </h1>
 
   <h3 align="center">
-    <i>Software Engineering Student specializing in C & Low-Level Architecture</i>
+    <i>Software Engineering Student & Agentic Systems Engineer specializing in C/C++ & Low-Level Architecture</i>
   </h3>
   
   <p align="center">
@@ -26,12 +26,11 @@
 
 ### 🚀 Under the Hood
 
-I specialize in **C** and **Low-Level Architecture**. While modern stacks add layers of abstraction, I dig deep to understand how memory, processes, and kernels actually communicate.
+I specialize in **C/C++** and **Low-Level Architecture**. While modern stacks add layers of abstraction, I dig deep to understand how memory, processes, and kernels actually communicate.
 
-- 🔭 I’m currently working on: **High-performance C algorithms** & experimenting with **AI Agents** using SOTA models.
-- 🌱 I’m currently learning: **C++, Networking & [Generative AI Architecture](https://github.com/fgroo/42-Berlin-Engine)**
-- ⚡ **Current Obsession:** I wrote a `get_next_line` function with **O(n)** complexity because standard implementations felt too overengineered.
-  <br>_(Truth be told: A past Code Golfing challenge left me slightly traumatized. But while revisiting the code to help a peer, I kept having "wait a minute" moments — which led me to rewrite the whole thing into one of the most compact and efficient implementations to date.)_
+- 🔭 I'm currently working on: **High-performance C/C++ algorithms** ([arena_alloc](https://github.com/fgroo/arena_alloc)) & experimenting with **AI Agents** using SOTA models in self-made environments, tools, and software.
+- 🌱 I'm currently learning: **[C++](https://github.com/fgroo/cpp05) & Engineering Economical Agentic Systems**
+- ⚡ **Current Obsession:** Understanding computer instructions and hardware execution for gathering the knowledge to write more thoughtful, lower-level code.
 
 ### 🛠️ Tech Stack
 
@@ -53,15 +52,4 @@ I specialize in **C** and **Low-Level Architecture**. While modern stacks add la
 
 <!--
 **fgroo/fgroo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
