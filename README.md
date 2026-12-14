@@ -8,7 +8,7 @@
   </h1>
 
   <h3 align="center">
-    <i>Software Engineering Student & Agentic Systems Engineer specializing in C/C++ & Low-Level Architecture</i>
+     <i>Peer Software Engineer & Agentic Systems Engineer specializing in C/C++ & Low-Level Architecture</i>
   </h3>
   
   <p align="center">
